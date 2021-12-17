@@ -1,8 +1,8 @@
 # Engine Terminology
 
-Common terms, shorthand's, and abbreviations used by the GODS engine, and LegoRR when not referring to game-specific names (i.e. Achievement, but not Geo-Dome).
+> **This list is incomplete**
 
-This list is a work in progress.
+Common terms, shorthand's, and abbreviations used by the GODS engine, and LegoRR when not referring to game-specific names (i.e. Achievement, but not Geo-Dome).
 
 ***
 
@@ -19,6 +19,14 @@ The available source code and `Lego.cfg` file shows that DDI uses British Englis
 |**Initialise**|Initialize|Module setup|
 |**Neighbour**|Neighbor| |
 |**Normalise**<br>Normalize| |Both spellings used in Maths module (with Normalize as the primary)|
+
+### Mispellings
+
+Inconsistent and incorrect spellings that will not be adopted by OpenLRR.
+
+|Incorrect|Correct|
+|:--------|:------|
+|Acheive|**Achieve**|
 
 ***
 
