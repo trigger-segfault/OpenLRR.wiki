@@ -1,7 +1,5 @@
 # Running LEGO Rock Raiders
 
-> **Under construction**
-
 Information on getting a standard copy of LRR to run (without OpenLRR). These instructions are a prerequisite for running OpenLRR.
 
 
