@@ -6,27 +6,25 @@ Information on getting a standard copy of LRR to run (without OpenLRR). However,
 
 ## Files checklist
 
-The following are groups of files to expect when running LRR. This section acts as a checklist to ensure you have everything you need. But it's highly recommended to follow the [Master Guide]() when setting everything up for the first time.
+This section acts as a checklist to ensure you have everything you need. It's highly recommended to follow the [Master Guide]() when setting everything up for the first time, however.
 
 <!--&#9679;-->
 
+**Legend:** <kbd>&check;</kbd> Required, <kbd>&#9673;</kbd> Recommended choice, <kbd>&cir;</kbd> Unrecommended choice, <kbd>&nbsp;</kbd> Not required
+
 |Files| |About / Source|
 |:----|-|:----|
-|`Data/`<br>`LegoRR0.wad`<br>`LegoRR1.wad`|&check;|Game data<br><sup> [install folder] </sup>|
-| | |**Game exe** |
-|`LegoRR.exe`<br>`LegoRR.icd`|&cir;|Game exe (Vanilla/DRM)<br><sup> [install folder] </sup>|
-|`LegoRR.exe`|&#9673;|Game exe (Masterpiece Edition)<br><sup> [download](https://rockraidersunited.com/files/lego_rock_raiders/resources/lrr-masterpiece-edition-exe-r249/) </sup>|
-|`LegoRRCE.exe`<br>`lrrce.dll`|&cir;|Game exe (Community Edition)<br><sup> [download](https://rockraidersunited.com/topic/8638-rock-raiders-community-edition-v1031/) </sup>|
-|`openlrr.dll`<br>`OpenLRR.exe`|&#9673;|Game exe (OpenLRR release)<br><sup> [requires build] </sup>|
-|`openlrr-d.dll`<br>`OpenLRR-d.exe`|&cir;|Game exe (OpenLRR debug)<br><sup> [requires build] </sup>|
-| | | |
-|`D3DRM.dll`|&check;|D3DRM missing dll<br><sup> [download](https://rockraidersunited.com/files/lego_rock_raiders/resources/d3drm-r53/) </sup>|
-| | |**DirectDraw speed fix**|
-|`D3D8.dll`<br>`D3DImm.dll`<br>`DDraw.dll`<br>`dgVoodoo.conf`<br>`dgVoodooCpl.exe`|&#9673;|DirectDraw speed fix (dgVoodoo)<br><sup> [guide](https://rockraidersunited.com/guides/run-lego-rock-raiders-with-dgvoodoo-r7/), [download v2.55.4](https://rockraidersunited.com/files/general-tools/dgvoodoo-2554-r52/), [download v2.53](https://rockraidersunited.com/files/general-tools/dgvoodoo-253-r110/) </sup>|
-|`ddraw.dll`|&cir;|DirectDraw speed fix (DDrawCompat)|
-| | | |
-|`Data/AVI/`<br>`Data/Sounds/Streamed/Atmosdel.wav`<br>`Data/Sounds/Streamed/stats.wav`| |Running without CD<br><sup> [CD/ISO] </sup>|
-|`Music/`<br>`libogg-0.dll`<br>`libvorbis-0.dll`<br>`libvorbisfile-3.dll`<br>`winmm.dll`| |Music without CD fix<br><sup> [guide](https://rockraidersunited.com/guides/lrr-music-without-cd-fix-r11/), [download](https://rockraidersunited.com/files/lego_rock_raiders/resources/lrr-music-fix-v11-r258/) </sup>|
+|`Data/`<br>`LegoRR0.wad`<br>`LegoRR1.wad`|&check;|Game data<br><sup>[install folder]</sup>|
+|`LegoRR.exe`<br>`LegoRR.icd`|&cir;|Game exe (Vanilla/DRM)<br><sup>[install folder]</sup>|
+|`LegoRR.exe`|&#9673;|Game exe (Masterpiece Edition)<br><sup>[download](https://rockraidersunited.com/files/lego_rock_raiders/resources/lrr-masterpiece-edition-exe-r249/)</sup>|
+|`LegoRRCE.exe`<br>`lrrce.dll`|&cir;|Game exe (Community Edition)<br><sup>[download](https://rockraidersunited.com/topic/8638-rock-raiders-community-edition-v1031/)</sup>|
+|`openlrr.dll`<br>`OpenLRR.exe`|&#9673;|Game exe (OpenLRR release)<br><sup>[requires build]</sup>|
+|`openlrr-d.dll`<br>`OpenLRR-d.exe`|&cir;|Game exe (OpenLRR debug)<br><sup>[requires build]</sup>|
+|`D3DRM.dll`|&check;|D3DRM missing dll<br><sup>[download](https://rockraidersunited.com/files/lego_rock_raiders/resources/d3drm-r53/)</sup>|
+|`D3D8.dll`<br>`D3DImm.dll`<br>`DDraw.dll`<br>`dgVoodoo.conf`<br>`dgVoodooCpl.exe`|&#9673;|DirectDraw lag fix (dgVoodoo)<br><sup>[guide](https://rockraidersunited.com/guides/run-lego-rock-raiders-with-dgvoodoo-r7/), [download v2.55.4](https://rockraidersunited.com/files/general-tools/dgvoodoo-2554-r52/), [download v2.53](https://rockraidersunited.com/files/general-tools/dgvoodoo-253-r110/)</sup>|
+|`ddraw.dll`|&cir;|DirectDraw lag fix (DDrawCompat)<br><sup>[guide](https://rockraidersunited.com/guides/run-lego-rock-raiders-with-dgvoodoo-r7/page/11/?tab=comments#comment-250), [download](https://github.com/narzoul/DDrawCompat/releases)</sup>|
+|`Data/AVI/`<br>`Data/Sounds/Streamed/Atmosdel.wav`<br>`Data/Sounds/Streamed/stats.wav`| |Run without CD<br><sup>[CD/ISO], [download avi](https://rockraidersunited.com/files/lego_rock_raiders/resources/rock-raiders-avi-cutscenes-r296/), [download sounds](https://rockraidersunited.com/files/lego_rock_raiders/resources/atmosdel-and-statswav-r323/)</sup>|
+|`Music/`<br>`libogg-0.dll`<br>`libvorbis-0.dll`<br>`libvorbisfile-3.dll`<br>`winmm.dll`| |Music without CD fix<br><sup>[guide](https://rockraidersunited.com/guides/lrr-music-without-cd-fix-r11/), [download](https://rockraidersunited.com/files/lego_rock_raiders/resources/lrr-music-fix-v11-r258/)</sup>|
 
 |Files|Usage|
 |:----|:----|
@@ -55,7 +53,7 @@ The following are groups of files to expect when running LRR. This section acts 
     3. Re-apply whenever the exe (or folder) is moved or renamed.
 4. D3DRM missing dll         <kbd>Step #3</kbd>
     * D3DRM.DLL - [Download](https://rockraidersunited.com/files/lego_rock_raiders/resources/d3drm-r53/)
-5. DirectDraw speed fix      <kbd>Step #4</kbd>
+5. DirectDraw lag fix      <kbd>Step #4</kbd>
     * A) dgVoodoo - [Guide](https://rockraidersunited.com/guides/run-lego-rock-raiders-with-dgvoodoo-r7/), [Download v2.55.4](https://rockraidersunited.com/files/general-tools/dgvoodoo-2554-r52/), [Download v2.53](https://rockraidersunited.com/files/general-tools/dgvoodoo-253-r110/)
     * B) DDrawCompat
 6. Run without CD            
@@ -114,10 +112,11 @@ The following are groups of files to expect when running LRR. This section acts 
 
 #### Guides
 
-* [Your Master Guide to get LRR to run](https://rockraidersunited.com/guides/your-master-guide-to-get-lrr-to-run-r12/)
-* [Rock Raiders Music without CD Fix](https://rockraidersunited.com/guides/lrr-music-without-cd-fix-r11/)
+* [Your Master Guide to get LRR to run](https://rockraidersunited.com/guides/your-master-guide-to-get-lrr-to-run-r12/) (recommended)
 * [Run LEGO Rock Raiders with dgVoodoo](https://rockraidersunited.com/guides/run-lego-rock-raiders-with-dgvoodoo-r7/)
+* [Run LEGO Rock Raiders with DDrawCompat](https://rockraidersunited.com/guides/run-lego-rock-raiders-with-dgvoodoo-r7/page/11/?tab=comments#comment-250)
 * [Run Rock Raiders in Windowed Mode](https://rockraidersunited.com/guides/run-rock-raiders-in-windowed-mode-r3/)
+* [Rock Raiders Music without CD Fix](https://rockraidersunited.com/guides/lrr-music-without-cd-fix-r11/)
 
 #### Enhancements
 
@@ -132,3 +131,26 @@ The following are groups of files to expect when running LRR. This section acts 
 * [DgVoodoo 2.53](https://rockraidersunited.com/files/general-tools/dgvoodoo-253-r110/)
 * [Rock Raiders Music Fix](https://rockraidersunited.com/files/lego_rock_raiders/resources/lrr-music-fix-v11-r258/)
 * [Rock Raiders Alternate Installer](https://github.com/le717/Rock-Raiders-Alternate-Installer/releases)
+
+<!-- REFERENCES -->
+
+[Guide_Master]: <https://rockraidersunited.com/guides/your-master-guide-to-get-lrr-to-run-r12/>  "Your Master Guide to get LRR to run"
+[Guide_dgVoodoo]: <https://rockraidersunited.com/guides/run-lego-rock-raiders-with-dgvoodoo-r7/> "Run LEGO Rock Raiders with dgVoodoo"
+[Guide_DDrawCompat]: <https://rockraidersunited.com/guides/run-lego-rock-raiders-with-dgvoodoo-r7/page/11/?tab=comments#comment-250> "Run LEGO Rock Raiders with DDrawCompat (comment)"
+[Guide_Windowed]: <https://rockraidersunited.com/guides/run-rock-raiders-in-windowed-mode-r3/>   "Run Rock Raiders in Windowed Mode"
+[Guide_MusicFix]: <https://rockraidersunited.com/guides/lrr-music-without-cd-fix-r11/>           "Rock Raiders Music without CD Fix"
+
+[Page_LRRCE]: <https://rockraidersunited.com/topic/8638-rock-raiders-community-edition-v1031/>   "Rock Raiders: Community Edition"
+[Page_Cafeteria]: <https://rockraidersunited.com/topic/4521-cafeteria-10-beta-7-launcher-mod-loader-for-lrr/> "Cafeteria - Launcher &amp; Mod Loader for LRR"
+
+[DL_Masterpiece]: <https://rockraidersunited.com/files/lego_rock_raiders/resources/lrr-masterpiece-edition-exe-r249/> "LRR Masterpiece Edition Executable"
+[DL_D3DRM]: <https://rockraidersunited.com/files/lego_rock_raiders/resources/d3drm-r53/>    "D3DRM DLL"
+[DL_dgVoodoo2_55_4]: <https://rockraidersunited.com/files/general-tools/dgvoodoo-2554-r52/> "DgVoodoo 2.55.4"
+[DL_dgVoodoo2_53]: <https://rockraidersunited.com/files/general-tools/dgvoodoo-253-r110/>   "DgVoodoo 2.53"
+[DL_MusicFix]: <https://rockraidersunited.com/files/lego_rock_raiders/resources/lrr-music-fix-v11-r258/>     "Rock Raiders Music Fix (v1.1)"
+[DL_AVI]: <https://rockraidersunited.com/files/lego_rock_raiders/resources/rock-raiders-avi-cutscenes-r296/> "Rock Raiders AVI Cutscenes"
+[DL_Sounds]: <https://rockraidersunited.com/files/lego_rock_raiders/resources/atmosdel-and-statswav-r323/>   "Atmosdel and Stats.wav"
+[DL_AltInstaller]: <https://github.com/le717/Rock-Raiders-Alternate-Installer/releases>     "Rock Raiders Alternate Installer"
+
+
+
