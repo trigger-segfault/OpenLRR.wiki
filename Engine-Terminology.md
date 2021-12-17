@@ -36,6 +36,15 @@ Inconsistent and incorrect spellings that will not be adopted by OpenLRR.
 |:---|:-------|:----|
 |**Act**|Activity|`.ae` files and the current behaviour/animation of an object|
 |**Anim**|Animation|Shorthand is used for 3D animation resources|
-|**Init**|Initialise|1. Setup for a portion of a module or structure.<br>2. Init module for the Mode Selection dialog|
+|**Flic**| |`.flh` Autodesk 2D animation file format|
+|**FTM**|Force Texture Management|`-ftm` command line option (primarily for Voodoo2 cards)|
+|**FVF**|Force Vertex Fog|`-fvf` command line option|
+|**Init**|Initialise|1. Setup for a portion of a module or structure<br>2. Init module for the Mode Selection dialog|
+|**Lightwave**<br>**LW**| |File format for models<br>`.lws` scene files (plaintext)<br>`.lwo` object files (binary)|
 |**ListSet**| |Common type of pool/container for storing frequently allocated structures (used by 9 modules)|
-|**Pen**|Palette Entry|8-bit images generally have special colours for their 0th and 255th (final) entries|
+|**Null**| |Point of interests defined in Lightwave models|
+|**Pen**|Palette Entry|8-bit images use a 256-entry palette of 24-bit colours.<br>0th and 255th (final) entries generally have special properties.|
+|**Reduce**| |`-reduce*` command line options to exclude loading more expensive game resources (denoted with `!` key prefix in `Lego.cfg`)|
+|**RNC**|Rob Northern Compression|Optional compression method for **Wad** file entries (never used by LRR)|
+|**Shutdown**| |Module cleanup|
+|**Wad**|"**W**here's **A**ll the **D**ata?"|`.wad` archive format used to store readonly, non-streamed files within a single system file (improves read speed, reduces total size, and reduces filesystem bloat)|
