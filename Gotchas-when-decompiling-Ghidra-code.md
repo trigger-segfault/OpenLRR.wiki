@@ -86,20 +86,20 @@ Sometimes functions end up re-using local variables, and sometimes only one of t
 ```cpp
 float local;
 uint ulocal;
-struct U {
+struct A {
   uint ufield;
   float ffield;
 };
-U u;
+A a;
 // shorthand: uint local = 1;
 local = 1.4013e-45;
 // shorthand: float local = 100.0;
 local = (float)&DAT_42c80000;
 // shorthand: u.ufield = uint local;
-u.ufield = (uint)local;
+a.ufield = (uint)local;
 // shorthand: u.ffield = float local;
 // It's very rare to see a blanket cast to float without any extra casts or __ftol being involved.
-u.ffield = (float)ulocal;
+a.ffield = (float)ulocal;
 ```
 
 ### Pointer difference index
